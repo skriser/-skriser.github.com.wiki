@@ -1,1 +1,2 @@
-Welcome to the -skriser.github.com wiki!
+通过使用GitHub给自己一个稳定的笔记记录的地方；
+
